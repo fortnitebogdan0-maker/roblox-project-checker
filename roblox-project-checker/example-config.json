@@ -1,0 +1,5 @@
+{
+  "required_paths": ["README.md", "src"],
+  "forbidden_paths": [".env"],
+  "required_extensions": [".lua"]
+}
